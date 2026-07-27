@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">BiliScanner</string>
+
+    <string name="btn_grant_overlay">开启悬浮窗权限</string>
+    <string name="btn_start_capture">开始悬浮监控</string>
+    <string name="btn_stop_capture">停止悬浮监控</string>
+    <string name="status_overlay_missing">未开启悬浮窗权限</string>
+    <string name="status_ready">已就绪，可开始悬浮监控</string>
+    <string name="status_running">悬浮监控运行中</string>
+
+    <string name="notification_channel_name">截图识别监控</string>
+    <string name="notification_title">BiliScanner 正在监控截图识别</string>
+    <string name="notification_action_stop">停止</string>
+
+    <string name="toast_no_card_detected">未检测到B站卡片</string>
+    <string name="toast_bvid_copied">BV号已复制，可在B站内确认跳转</string>
+
+    <string name="btn_calibrate_qq">校准QQ卡片区域</string>
+    <string name="btn_calibrate_wechat">校准微信卡片区域</string>
+    <string name="calibration_status_done">已校准</string>
+    <string name="calibration_status_missing">未校准，使用默认规则</string>
+
+    <string name="label_ball_size">悬浮球大小</string>
+</resources>
